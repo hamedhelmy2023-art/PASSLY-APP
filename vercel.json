@@ -1,0 +1,5 @@
+{
+  "version": 2,
+  "buildCommand": "mkdir -p public /tmp/passly-build && unzip -oq PASSLY-latest-updated.zip 'passly_latest_work/site/*' -d /tmp/passly-build && cp -R /tmp/passly-build/passly_latest_work/site/. public",
+  "outputDirectory": "public"
+}
